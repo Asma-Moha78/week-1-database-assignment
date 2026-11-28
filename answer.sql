@@ -1,13 +1,40 @@
-Week 1 Database Assignment
-Topic: Library Management System
-Step 1: Create a database
-CREATE DATABASE library_management;
+/* Week 1 Assignment: Creating a MySQL Database */
 
-Step 2: Display all databases
-SHOW DATABASES;
+/* Question 1: Create a School Management Database */
 
-Step 3: Select the database
-USE library_management;
+CREATE DATABASE school_management;
 
-Step 4: Confirm the selected database
-SELECT DATABASE();
+
+/* Question 2: Select the School Management Database */
+
+USE school_management;
+
+
+/* Question 3: Create a Students Table */
+
+CREATE TABLE students (
+    studentID INT PRIMARY KEY,
+    fullName VARCHAR(100),
+    age INT,
+    class VARCHAR(50)
+);
+
+
+/* Question 4: Insert Student Records */
+
+INSERT INTO students (studentID, fullName, age, class)
+VALUES
+(1, 'John Doe', 18, 'Form 1'),
+(2, 'Jane Smith', 19, 'Form 2'),
+(3, 'Emily Clark', 17, 'Form 3');
+
+
+/* Question 5: Display All Students */
+
+SELECT * FROM students;
+
+
+/* Question 6: Count Total Students */
+
+SELECT COUNT(*) AS total_students
+FROM students;
